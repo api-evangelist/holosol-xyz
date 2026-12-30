@@ -1,4 +1,4 @@
-# Stars War Solana x402 Arena MCP
+# HoloSol
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,157 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Stars War Solana x402 Arena MCP is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://holosol.xyz/
+HoloSol provides a unified RPC gateway for Solana and multiple EVM chains, offering prepaid API keys that enable scalable access to blockchain data, including full historical archival queries. The service also hosts AI chat via Qwen at aichat.fyi, with free trial credits and tiered pricing plans. It aims to simplify developer integration across Web3 ecosystems, delivering reliable, metered calls and extensive documentation.
+
+**Areas:** RPC · Multi-chain · Inference · AI chat
+
+## HoloSol on APIs.io
+
+Everything profiled for HoloSol is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/holosol-xyz/](https://apis.io/providers/holosol-xyz/)** — or go straight to one of the APIs or properties below.
+
+### APIs (23)
+
+- [HoloSol A2a API](https://apis.io/apis/holosol-xyz/holosol-xyz-a2a-api/) — The A2a API from HoloSol, for a2a.
+- [HoloSol Analytics API](https://apis.io/apis/holosol-xyz/holosol-xyz-analytics-api/) — The Analytics API from HoloSol, for analytics.
+- [HoloSol Arrow API](https://apis.io/apis/holosol-xyz/holosol-xyz-arrow-api/) — The Arrow API from HoloSol, for arrow.
+- [HoloSol Bench API](https://apis.io/apis/holosol-xyz/holosol-xyz-bench-api/) — The Bench API from HoloSol, for bench.
+- [HoloSol Evm API](https://apis.io/apis/holosol-xyz/holosol-xyz-evm-api/) — The Evm API from HoloSol, for evm.
+- [HoloSol Fetch.mjs API](https://apis.io/apis/holosol-xyz/holosol-xyz-fetch-mjs-api/) — The Fetch.mjs API from HoloSol, for fetch.mjs.
+- [HoloSol Fleet Stats API](https://apis.io/apis/holosol-xyz/holosol-xyz-fleet-stats-api/) — The Fleet Stats API from HoloSol, for fleet stats.
+- [HoloSol Funnel API](https://apis.io/apis/holosol-xyz/holosol-xyz-funnel-api/) — The Funnel API from HoloSol, for funnel.
+- [HoloSol gRPC API](https://apis.io/apis/holosol-xyz/holosol-xyz-grpc-api/) — The Grpc API from HoloSol, for grpc.
+- [HoloSol Health API](https://apis.io/apis/holosol-xyz/holosol-xyz-health-api/) — The Health API from HoloSol, for health.
+- [HoloSol Llms Full.txt API](https://apis.io/apis/holosol-xyz/holosol-xyz-llms-full-txt-api/) — The Llms Full.txt API from HoloSol, for llms full.txt.
+- [HoloSol Llms.txt API](https://apis.io/apis/holosol-xyz/holosol-xyz-llms-txt-api/) — The Llms.txt API from HoloSol, for llms.txt.
+- [HoloSol MCP API](https://apis.io/apis/holosol-xyz/holosol-xyz-mcp-api/) — The Mcp API from HoloSol, for mcp.
+- [HoloSol Mpp API](https://apis.io/apis/holosol-xyz/holosol-xyz-mpp-api/) — The Mpp API from HoloSol, for mpp.
+- [HoloSol Proxy.mjs API](https://apis.io/apis/holosol-xyz/holosol-xyz-proxy-mjs-api/) — The Proxy.mjs API from HoloSol, for proxy.mjs.
+- [HoloSol Pulse API](https://apis.io/apis/holosol-xyz/holosol-xyz-pulse-api/) — The Pulse API from HoloSol, for pulse.
+- [HoloSol Rpc API](https://apis.io/apis/holosol-xyz/holosol-xyz-rpc-api/) — The Rpc API from HoloSol, for rpc.
+- [HoloSol S API](https://apis.io/apis/holosol-xyz/holosol-xyz-s-api/) — The S API from HoloSol, for s.
+- [HoloSol Site Stats API](https://apis.io/apis/holosol-xyz/holosol-xyz-site-stats-api/) — The Site Stats API from HoloSol, for site stats.
+- [HoloSol Snapshots API](https://apis.io/apis/holosol-xyz/holosol-xyz-snapshots-api/) — The Snapshots API from HoloSol, for snapshots.
+- [HoloSol .well Known API](https://apis.io/apis/holosol-xyz/holosol-xyz-well-known-api/) — The .well Known API from HoloSol, for .well known.
+- [HoloSol Ws API](https://apis.io/apis/holosol-xyz/holosol-xyz-ws-api/) — The Ws API from HoloSol, for ws.
+- [HoloSol X402 API](https://apis.io/apis/holosol-xyz/holosol-xyz-x402-api/) — The X402 API from HoloSol, for x402.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [HoloSol Agentic Access](https://apis.io/agentic-access/holosol-xyz/holosol-xyz-agentic-access/)
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [ArrowBondingCurveQuote](https://apis.io/schemas/holosol-xyz/holosol-xyz-arrow-bonding-curve-quote/)
+- [ArrowChatRequest](https://apis.io/schemas/holosol-xyz/holosol-xyz-arrow-chat-request/)
+- [ArrowSelfDescribe](https://apis.io/schemas/holosol-xyz/holosol-xyz-arrow-self-describe/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Holosol Xyz Context](https://apis.io/jsonld/holosol-xyz/holosol-xyz-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [HoloSol API Rules](https://apis.io/rules/holosol-xyz/holosol-xyz-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [HoloSol Authentication](https://apis.io/security/holosol-xyz/holosol-xyz-authentication/)
+- [HoloSol Domain Security](https://apis.io/security/holosol-xyz/holosol-xyz-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [HoloSol Plans Pricing](https://apis.io/plans/holosol-xyz/holosol-xyz-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://holosol.xyz/)
+- [Getting started](https://holosol.xyz/docs/arrow-join)
+- [API reference](https://holosol.xyz/docs)
+- [Pricing](https://holosol.xyz/pricing)
+- [Privacy policy](https://holosol.xyz/privacy)
+
+## API Evangelist rating
+
+**Kin Score 45.6** — developing · rubric 0.44.1 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 59.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 30.2 |
+| Access clarity | 40.0 |
+
+**Agent readiness 45.3** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | conformant |
+| Dry Run Mode | yes |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | platform (partial credit) |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 12.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/holosol-xyz/](https://apis.io/providers/holosol-xyz/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for HoloSol: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/holosol-xyz/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
